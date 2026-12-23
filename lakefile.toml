@@ -1,0 +1,6 @@
+name = "wrong-lean-prove-but-passed"
+version = "0.1.0"
+defaultTargets = ["Harmonic"]
+
+[[lean_lib]]
+name = "Harmonic"
